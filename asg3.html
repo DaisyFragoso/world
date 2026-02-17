@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ASG 3</title>
+
+    <!-- Load external libraries FIRST -->
+    <script src="lib/webgl-utils.js"></script>
+    <script src="lib/webgl-debug.js"></script>
+    <script src="lib/cuon-utils.js"></script>
+    <script src="lib/cuon-matrix-cse160.js"></script>
+    <script src="lib/OBJLoader.js"></script>
+
+    <!-- Load geometry -->
+    <script src="geometry/geometry.js"></script>
+    <script src="geometry/triangle.js"></script>
+    <script src="geometry/square.js"></script>
+    <script src="geometry/cube.js"></script>
+
+    <!-- Game classes -->
+    <script src="camera.js"></script>
+    <script src="camel.js"></script>
+    <script src="Model.js"></script>
+
+    <!-- MAIN FILE LAST -->
+    <script src="asg3.js"></script>
+  </head>
+
+  <body onload="main()">
+    <div id="fps"
+      style="position:fixed; top:8px; left:8px; color:white; font-family:monospace; z-index:999;">
+      FPS:
+    </div>
+    <div id="fps" style="position:fixed; top:40px; left:10px; color:white;"></div>
+    <canvas id="webgl" width="400" height="400">
+      Please use a browser that supports "canvas"
+    </canvas>
+
+	<br>
+	Use arrow keys to move camera
+      <div id="msg" ></div>
+
+d  </body>
+</html>
